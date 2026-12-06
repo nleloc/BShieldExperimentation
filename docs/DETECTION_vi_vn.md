@@ -352,7 +352,7 @@ stat /system/addon.d
 - Cài đặt bản mới nhất của `simple_bshield_bypass_module`
 - Cài đặt [HMA-OSS](https://github.com/frknkrc44/HMA-OSS) và chọn app có BShield, bật ẩn, vào mục tùy chỉnh, chế độ hoạt động danh sách đen, mở đang sử dụng thiết lập trước - chọn thêm ứng dụng ROM Tùy chỉnh.
 - Đối với cơ chế đầu tiên, hiện tại chúng ta có 2 cách khắc phục:
-  - Phương pháp 1: Đối với thiết bị có hỗ trợ susfs, bạn có thể cài đặt BRENE và bật Hide Custom ROM Paths cùng Hide /system/addon.d Path. Lưu ý: Nếu bạn vẫn muốn sử dụng susfs4ksu-module, bạn có thể cần lấy danh sách từ termux bằng lệnh trong mục Cơ chế (Mechanism) ở trên và thêm vào SUS PATH LOOP.
+  - Phương pháp 1: Đối với thiết bị có hỗ trợ susfs, bạn có thể cài đặt [BRENE](https://github.com/rrr333nnn333/BRENE/releases/latest) và bật **Hide Custom ROM Paths** cùng **Hide /system/addon.d Path**. Lưu ý: Nếu bạn vẫn muốn sử dụng susfs4ksu-module, bạn có thể cần lấy danh sách từ termux bằng lệnh trong mục [Cơ chế](#cơ-chế) ở trên và thêm vào SUS PATH LOOP.
   - Phương pháp 2: Đối với thiết bị dùng APatch/KernelSU có hỗ trợ NoMount (GKI cài qua [NoMount](https://github.com/maxsteeel/nomount/releases), non-GKI cần tự compile theo [hướng dẫn](https://github.com/maxsteeel/nomount/blob/master/kernel/README.md)), bạn có thể cài đặt [NM File Hide](https://github.com/nleloc/nm-file-hide/releases) và bật **Hide custom ROM paths** cùng **Hide /system/addon.d**. Ngoài ra, có thể bật thêm các tùy chọn khác trong WebUI nếu cần.
 
 Đối với người dùng không sử dụng susfs hay nomount, chúng tôi đang phát triển một giải pháp tạm thời qua zygisk. Tuy nhiên, nó có thể sẽ là mã nguồn đóng trong một khoảng thời gian cho đến khi có bản phát hành ổn định, tương tự như trường hợp của TreatWheel.
