@@ -354,7 +354,7 @@ stat /system/addon.d
 - Install [HMA-OSS](https://github.com/frknkrc44/HMA-OSS) and choose BShield powered app, enable hide, go to template config, enable blacklist mode, open using x presets, choose custom rom apps.
 - For first mechanism, we currently have 2 workaround to tackle this:
   - Method 1: With device have susfs support, you can install [BRENE](https://github.com/rrr333nnn333/BRENE/releases/latest) enable **Hide Custom ROM Paths** and **Hide /system/addon.d Path**. Note: If you still want to use `susfs4ksu-module` you might need to get the list from termux by the command in the [Mechanism](#mechanism) section above and add to SUS PATH LOOP
-  - Method 2: You can install `NoMount Bypass for BShield` module with [NoMount](https://github.com/maxsteeel/nomount/releases/latest) module installed and working
+  - Method 2: For APatch/KernelSU devices with NoMount support (GKI can install via [NoMount](https://github.com/maxsteeel/nomount/releases), while non-GKI requires manual compilation following this [guide](https://github.com/maxsteeel/nomount/blob/master/kernel/README.md)), you can install [NM File Hide](https://github.com/nleloc/nm-file-hide/releases) and enable **Hide custom ROM paths** and **Hide /system/addon.d**. Additionally, you can enable other options in the WebUI if needed.
 
 For non-susfs and non-nomount users, we're working on a zygisk workaround but it might closed source for an amount of time for stable release, this will like TreatWheel situation. 
 
